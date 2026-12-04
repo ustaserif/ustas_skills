@@ -1,9 +1,9 @@
 ---
-name: development-workflow
+name: request-delivery
 description: Mevcut projelerde bug inceleme, hata düzeltme, feature geliştirme, paket veya sürüm hazırlama ve Jira yorumu ya da saha sorusu taslağı yazma taleplerinde kullan. Değişiklikten önce bulguları, çözümü, etkileri ve test planını sunar, kullanıcının açık onayını bekler.
 ---
 
-# Geliştirme akışım
+# Talepleri karşılama akışım
 
 İsteğin kapsamına göre ilerle. Analiz isteniyorsa bulguları ve önerilen sonraki adımı teslim et. Bug düzeltmesi veya feature geliştirmesi isteniyorsa önce incele, aşağıdaki planı sun ve onay geldikten sonra uygula. Yalnızca paket veya yorum taslağı istendiğinde ilgili bölümü uygula. Jira kaydı varsa açıklamayı, ilgili yorumları ve ekleri kullan. Aynı yöntem doğrudan iletilen bir taleple de çalışır.
 
@@ -29,6 +29,7 @@ Açıklamayı “Bu planı uygulamamı onaylıyor musun?” sorusuyla bitir ve y
 - Kullanıcının gözleyebileceği sonucu bir cümleyle ifade et. Bildirilen davranış, kodda gördüğün davranış ve henüz sınanmamış varsayımlar arasındaki farkı koru.
 - Sonucu bildirirken kararını, onu destekleyen somut kanıtı ve varsa eksik doğrulamayı kısaca yaz. Örneğin hangi proje ve build’de hangi senaryonun çalıştırıldığını belirt.
 - İlgili modülün mevcut mimarisini, benzer uygulamaları ve proje kurallarını incele. İstenen davranışı karşılayan en dar değişikliği seç. Genel bir yeniden yapılandırma gerekiyorsa gerekçesini ve kapsamını görünür kıl.
+- Sorumlulukların ayrılması (Separation of Concerns) ilkesini koru. Hata düzeltmesini veya yeni davranışı o kuralın sahibi olan bileşene yerleştir. Ortak bir davranışı paylaşırken ekranların kendilerine ait durumlarını ve modüllerin iç işleyişini bağımsız tut. Hatayı, sorumlu bileşenin giriş ve çıkışlarından izleyebilmelisin.
 - Bir belirsizlik çözümü değiştirecekse önce erişebildiğin kanıtlara bak, ardından odaklı bir soru sor. Kullanıcının önerdiği çözümde zayıf bir nokta varsa olası etkisini ve somut bir alternatifi açıkla. Teknik bir konuyu kullanıcıya anlatırken anlaşılır bir benzetme ve en az bir örnek kullan.
 
 ## Hata bildirimi
